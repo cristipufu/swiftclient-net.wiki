@@ -80,7 +80,7 @@ memcache_servers = 192.168.85.128:11211,192.168.85.129:11211
 
 ***
 
-* Create ___the ring files___ using the `swift-ring-builder` utility:
+* Create ___the ring files___ using the `swift-ring-builder` utility (___this step applies only for the first proxy node, because you need the same resulting files on all other nodes___):
 
 ```bash
 swift-ring-builder /etc/swift/account.builder create $PARTPOWER $REPLICAS $MINHOURS
