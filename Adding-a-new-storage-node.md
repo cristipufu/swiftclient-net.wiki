@@ -23,4 +23,4 @@ swift-ring-builder /etc/swift/container.builder rebalance
 swift-ring-builder /etc/swift/object.builder rebalance
 ```
 
-* Sync the nodes by copying the resulting `*ring.gz` files to all of them (proxy or storage nodes)
+* Sync the nodes by copying the resulting `*ring.gz` files to all of them (proxy or storage nodes) and ensure they are owned by the correct user!
