@@ -1,4 +1,4 @@
-Follow this tutorial - [Storage node configuration](https://github.com/vtfuture/SwiftClient/wiki/Storage-node-configuration).
+Follow this full tutorial if you are adding a new node, or just the mounting part if you are adding a new disk - [Storage node configuration](https://github.com/vtfuture/SwiftClient/wiki/Storage-node-configuration).
 
 After you've finished, follow the steps bellow:
 
