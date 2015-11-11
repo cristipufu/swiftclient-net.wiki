@@ -23,4 +23,4 @@ Lets assume you have an ASP.NET 5 MVC app that needs to manage documents, photos
 
 Below is a schematic view of our HA setup:
 
-![Cluster](https://github.com/vtfuture/SwiftClient/blob/master/src/SwiftClient.Demo/wwwroot//img/app-cluster.png)
+![Cluster](https://github.com/vtfuture/SwiftClient/blob/master/samples/SwiftClient.Demo/wwwroot/img/app-cluster.png)
