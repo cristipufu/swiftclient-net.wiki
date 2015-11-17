@@ -31,7 +31,7 @@ workers = 8
 user = swift
 
 [pipeline:main]
-pipeline = healthcheck proxy-logging cache tempauth proxy-logging proxy-server
+pipeline = healthcheck proxy-logging cache bulk slo dlo tempauth proxy-logging proxy-server
 
 [app:proxy-server]
 use = egg:swift#proxy
@@ -47,6 +47,15 @@ user_system_root = testpass .admin
 
 [filter:healthcheck]
 use = egg:swift#healthcheck
+
+[filter:bulk]
+use = egg:swift#bulk
+
+[filter:slo]
+use = egg:swift#slo
+
+[filter:dlo]
+use = egg:swift#dlo
 
 [filter:cache]
 use = egg:swift#memcache
