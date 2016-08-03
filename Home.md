@@ -25,4 +25,4 @@ The same architecture can be applied to the storage with Swift. You'll need to s
 
 Below is a schematic view of our HA setup:
 
-![Cluster](https://github.com/vtfuture/SwiftClient/blob/master/samples/SwiftClient.Demo/wwwroot/img/app-cluster.png)
+![Cluster](https://github.com/vtfuture/SwiftClient/blob/master/samples/SwiftClient.AspNetCore/wwwroot/images/app-cluster.png)
