@@ -32,5 +32,5 @@ swift -A http://$PROXY_IP:8080/auth/v1.0 -U system:root -K testpass download CON
 If you encounter problems, swift logs events in `/var/log/syslog`:
 
 ```bash
-cat /var/log/syslog | tail -n 50 #view last 50 lines
+tail /var/log/syslog -n 50 #view last 50 lines
 ```
