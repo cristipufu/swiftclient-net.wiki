@@ -13,3 +13,5 @@
 [Adding a new proxy node](https://github.com/vtfuture/SwiftClient/wiki/Adding-a-new-proxy-node)
 
 [Adding a new storage node](https://github.com/vtfuture/SwiftClient/wiki/Adding-a-new-storage-node)
+
+[Replacing a storage disk](https://github.com/vtfuture/SwiftClient/wiki/Replacing-a-storage-disk)
