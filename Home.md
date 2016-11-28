@@ -14,6 +14,8 @@
 
 [Adding a new storage node](https://github.com/vtfuture/SwiftClient/wiki/Adding-a-new-storage-node)
 
+[Replacing a storage disk](https://github.com/vtfuture/SwiftClient/wiki/Replacing-a-storage-disk)
+
 # Achieve high availability and scalability with OpenStack Swift and SwiftClient
 
 OpenStack Swift is an eventually consistent storage system designed to scale horizontally without any single point of failure. All objects are stored with multiple copies and are replicated across zones and regions making Swift  withstand failures in storage and network hardware. Swift can be used as a stand-alone distributed storage system on top of Linux without the need of expensive hardware solutions like NAS or SAN. 
